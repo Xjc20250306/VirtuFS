@@ -1,0 +1,26 @@
+{
+  "project": {
+    "name": "FileSystem Simulator",
+    "version": "1.0.0",
+    "description": "操作系统课程设计 - 文件系统模拟器"
+  },
+  "backend": {
+    "executable": "build/filesystem.exe",
+    "disk_file": "mock_disk.bin"
+  },
+  "filesystem": {
+    "block_size": 128,
+    "total_blocks": 1024,
+    "metadata_blocks": 64,
+    "buffer_pages": 8
+  },
+  "simulation": {
+    "block_write_delay_ms": 1000,
+    "buffer_swap_delay_ms": 1000,
+    "enable_delays": true
+  },
+  "frontend": {
+    "window_title": "OS课程设计前端",
+    "default_encoding": "utf-8"
+  }
+}
